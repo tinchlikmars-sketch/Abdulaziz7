@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <style>
+       
+        body {
+            margin: 0;
+            font-family: 'Arial', sans-serif;
+            background-color: #121212;
+            color: white;
+        }
+
+        
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 50px;
+            background: #000;
+        }
+
+        .logo { font-weight: bold; font-size: 24px; }
+        nav a { color: #888; text-decoration: none; margin: 0 15px; font-size: 14px; }
+        .btn-signup { background: white; color: black; padding: 8px 20px; border-radius: 20px; text-decoration: none; }
+
+        /* Hero Section */
+        .hero {
+            height: 80vh;
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url(./IMAGE\ \(1\).svg);
+            background-size: cover;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding-left: 10%;
+        }
+
+        .hero h1 { font-size: 60px; max-width: 500px; margin-bottom: 20px; }
+        .btn-blue { background: #0052ff; color: white; padding: 15px 30px; border-radius: 5px; text-decoration: none; width: fit-content; }
+
+        /* Bo'limlar */
+        .section {
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+            padding: 100px 10%;
+        }
+
+        .content { max-width: 400px; }
+        .content h2 { font-size: 32px; margin-bottom: 20px; }
+        .image-placeholder { width: 500px; height: 300px; background: #333; border-radius: 10px; }
+
+        /* Testimonials (Fikrlar) */
+        .testimonials {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            padding: 50px 10%;
+        }
+
+        .card {
+            background: #f9f9f9;
+            color: black;
+            padding: 40px 20px;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        .card img {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            margin-bottom: 20px;
+            object-fit: cover;
+        }
+
+        /* Footer */
+        footer {
+            padding: 40px;
+            text-align: center;
+            border-top: 1px solid #333;
+            font-size: 12px;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <img src="./IMAGE.svg" alt="">
+        <div class="logo"></div>
+        <nav>
+            <a href="#">Sounds</a>
+            <a href="#">Skills</a>
+            <a href="#">Plugins</a>
+            <a href="#">Studio</a>
+        </nav>
+        <a href="#" class="btn-signup">Sign up</a>
+    </header>
+
+    <section class="hero">
+        <h1>Step into the producer's playground</h1>
+        <p>Explore the world's best sample library.</p>
+        <a href="#" class="btn-blue">Try free</a>
+    </section>
+
+    <section class="section">
+        <div class="content">
+            <h2>A catalog so deep, it's dangerous.</h2>
+            <p>Expertly created and curated samples in any style imaginable.</p>
+            <a href="#" class="btn-blue">Explore Sounds</a>
+        </div>
+        <div class="image-placeholder" style="background: url(./IMAGE\ \(2\).svg) center/cover;"></div>
+    </section>
+
+    <section class="section" style="flex-direction: row-reverse;">
+        <div class="content">
+            <h2>A workflow that actually flows.</h2>
+            <p>Preview samples in your track's key and tempo.</p>
+            <a href="#" class="btn-blue">Workflow</a>
+        </div>
+        <div class="image-placeholder" style="background: url(./IMAGE\ \(3\).svg) center/cover;"></div>
+    </section>
+
+    <div class="testimonials">
+        <div class="card">
+            <img src="./IMAGE (4).svg" alt="user">
+            <p>"I can always find what I'm looking for on Splice."</p>
+            <strong>Andrew Huang</strong>
+        </div>
+        <div class="card">
+            <img src="./IMAGE (5).svg" alt="user">
+            <p>"Finally a way to buy plugins that works."</p>
+            <strong>KSHMR</strong>
+        </div>
+        <div class="card">
+            <img src="./IMAGE (6).svg" alt="user">
+            <p>"It's been fun to dive into Splice's creator community."</p>
+            <strong>Kesha Lee</strong>
+        </div>
+    </div>
+
+    <footer>
+        &copy; 2024 Splice.com All Rights Reserved | Terms of Use | Privacy Policy
+    </footer>
+
+</body>
+</html>
+</body>
+</html>
